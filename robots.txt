@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guadactm.github.io/sitemap.xml
