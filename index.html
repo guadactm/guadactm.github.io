@@ -93,6 +93,16 @@ h2{font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:800;letter-spacin
 .info h3{font-size:18px;margin-bottom:6px;color:var(--violet-d)}
 .info p{font-size:16px;color:var(--muted)}
 
+/* Patrocinadores */
+.spons{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.spons a{display:block;text-decoration:none;background:var(--white);border-radius:18px;padding:28px 26px;border-left:6px solid var(--violet);transition:transform .15s,box-shadow .15s}
+.spons a:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(27,18,69,.14)}
+.spons .logo{display:block;height:96px;width:auto;max-width:100%;object-fit:contain;margin-bottom:18px}
+.spons small{display:block;color:var(--muted);font-size:14px;margin-bottom:4px}
+.spons b{display:block;font-size:22px;font-weight:700;color:var(--violet-d);line-height:1.25;overflow-wrap:anywhere}
+.spons p{color:var(--muted);font-size:16px;margin-top:6px}
+.spons .go{display:inline-block;margin-top:14px;font-weight:600;font-size:15px;color:var(--violet)}
+
 /* Contacto */
 .contact{background:var(--indigo);color:var(--white)}
 .contact h2{color:var(--white)}
@@ -151,6 +161,7 @@ footer details p{margin-top:10px}
     <nav aria-label="Principal">
       <a href="#para-quien">Para quién</a>
       <a href="#como-empezar">Cómo empezar</a>
+      <a href="#patrocinadores">Patrocinadores</a>
       <a href="#contacto">Contacto</a>
       <a class="btn btn-main" href="https://forms.gle/LPuGk818Kp6BcFhFA" target="_blank" rel="noopener">Solicitar información</a>
     </nav>
@@ -210,14 +221,14 @@ footer details p{margin-top:10px}
     </div>
   </section>
 
-  <section class="alt" id="informacion">
+
+  <section class="alt" id="patrocinadores">
     <div class="wrap">
-      <h2>Información práctica</h2>
-      <p class="sub">Los detalles pueden variar según el grupo, por eso los confirmamos contigo directamente.</p>
-      <div class="info">
-        <div><h3>Dónde</h3><p>Guadalajara (Castilla-La Mancha, España) y provincia. Te indicamos el lugar concreto cuando te pongas en contacto.</p></div>
-        <div><h3>Días y horarios</h3><p>Se adaptan a cada grupo. Consúltanos la disponibilidad actual.</p></div>
-        <div><h3>Cuotas</h3><p>Te las detallamos según la modalidad que más te interese.</p></div>
+      <h2>Patrocinadores</h2>
+      <p class="sub">Gracias a quienes apoyan a Guadalajara CTM y al tenis de mesa.</p>
+      <div class="spons">
+        <a href="https://www.ikigaihauss.com/" target="_blank" rel="noopener"><img class="logo" src="ikigai-hauss.png" alt="Logotipo de IKIGAI HAUSS" onerror="this.remove()"><small>Sitio web</small><b>IKIGAI HAUSS</b><p>Casas con propósito</p><span class="go">Visitar ikigaihauss.com →</span></a>
+        <a href="https://www.instagram.com/viajes_amor_amar_a_marte/" target="_blank" rel="noopener"><img class="logo" src="viajes-amor.png" alt="Logotipo de @viajes_amor_amar_a_marte" onerror="this.remove()"><small>Instagram</small><b>@viajes_amor_amar_a_marte</b><span class="go">Ver perfil en Instagram →</span></a>
       </div>
     </div>
   </section>
@@ -238,7 +249,7 @@ footer details p{margin-top:10px}
 
 <footer>
   <div class="wrap">
-    <div>© 2026 Guadalajara CTM · Escuela de tenis de mesa</div>
+    <div>© 2026 Guadalajara CTM · Escuela de tenis de mesa · Guadalajara (España)</div>
     <details>
       <summary>Información básica sobre privacidad</summary>
       <p>Los datos que facilites en el formulario o por WhatsApp se usarán únicamente para responder a tu solicitud de información sobre la escuela. Puedes pedir el acceso, la corrección o la eliminación de tus datos escribiendo a guadactm@gmail.com. Si el formulario lo rellena una persona menor de edad, debe hacerlo su madre, padre o tutor legal.</p>
